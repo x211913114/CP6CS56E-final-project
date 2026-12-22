@@ -1,3 +1,3 @@
-# CP6CS56E-final-project
+# CP6CS56E-project
 
 Coursework project for **CP6CS56E: Database and Analytics**.
